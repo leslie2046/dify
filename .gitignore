@@ -273,3 +273,7 @@ web/.vitest-reports/
 # dify-agent-runtime
 dify-agent-runtime/bin/
 dify-agent-runtime/.integration-state
+# Database backups
+dumpall.sql
+*.sql.gz
+*.dump
