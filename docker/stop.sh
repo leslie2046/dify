@@ -1,2 +1,2 @@
 #!/bin/bash
-docker-compose -p dify stop 
+docker-compose -p dify down
